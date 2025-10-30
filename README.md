@@ -3,6 +3,7 @@
 A fast, typed list manager built with React + TypeScript. Create, edit, and delete items with smooth UX and local persistence.
 
 ## Why this stack
+- **Vite**: Lightning-fast dev server and optimized builds
 - React 18 + TypeScript: modern, typed UI development
 - Zustand: minimal, predictable state with clean CRUD actions
 - Zod + React Hook Form: robust validation and DX
@@ -22,11 +23,16 @@ A fast, typed list manager built with React + TypeScript. Create, edit, and dele
 # Install deps
 npm install
 
-# Start dev server
+# Start dev server (Vite)
 npm start
+# or
+npm run dev
 
 # Build production bundle
 npm run build
+
+# Preview production build
+npm run preview
 ```
 If PowerShell blocks scripts:
 ```powershell

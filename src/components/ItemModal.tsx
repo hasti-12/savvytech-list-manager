@@ -66,7 +66,7 @@ export const ItemModal: React.FC<ModalProps> = ({isOpen, onClose, item, mode, on
                     animate={{opacity: 1}}
                     exit={{opacity: 0}}
                     className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black bg-opacity-50"
-                    onClick={(e) => e.target === e.currentTarget && onClose()}
+                    onClick={(e) => e.target === e.currentTarget && closeButton()}
                 >
                     <motion.div
                         initial={{opacity: 0, scale: 0.95, y: 20}}

@@ -20,11 +20,7 @@ function App() {
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [confirmLoading, setConfirmLoading] = useState(false);
 
-  const addItem = useListStore((state) => state.addItem);
-  const updateItem = useListStore((state) => state.updateItem);
-  const deleteItem = useListStore((state) => state.deleteItem);
-  const loading = useListStore((state) => state.loading);
-  const error = useListStore((state) => state.error);
+  const { addItem, updateItem, deleteItem, loading, error } = useListStore();
   
   const { items } = useListItems();
 
